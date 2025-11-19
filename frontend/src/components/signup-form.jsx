@@ -34,8 +34,9 @@ export function SignupForm({ className, ...props }) {
       return
     }
 
-    if (name && name.length > 100) {
-      setClientError('Name must be 100 characters or less.')
+    const nameRegex = /^[a-zA-Z\s'-]*$/
+    if (name && !nameRegex.test(name)) {
+      setClientError('Name can only contain letters')
       return
     }
 

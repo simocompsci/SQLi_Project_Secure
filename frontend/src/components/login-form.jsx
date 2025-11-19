@@ -25,12 +25,12 @@ export function LoginForm({ className, ...props }) {
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
     if (!emailRegex.test(email)) {
-      setClientError('Please enter a valid email address.')
+      setClientError('Please Enter valid credentials.')
       return
     }
 
     if (!password || password.length < 8) {
-      setClientError('Password must be at least 8 characters.')
+      setClientError('Please Enter valid credentials.')
       return
     }
 
